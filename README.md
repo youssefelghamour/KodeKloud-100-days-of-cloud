@@ -43,46 +43,46 @@ Each daily folder includes a dedicated `README.md` containing:
 
 This section covers virtual server provisioning and compute management. I created key pairs, launched EC2 instances across various Linux distributions, configured user data bootstrap scripts to install web servers on launch, adjusted instance types for vertical scaling, enabled stop and termination protections, built custom AMIs, built Auto Scaling Groups behind a load balancer, and performed live storage expansions using `growpart` and `xfs_growfs`.
 
-* [Day 1 - Create Key Pair](<./Day 1 - Create Key Pair>)
-* [Day 6 - Launch EC2 Instance](<./Day 6 - Launch EC2 Instance>)
-* [Day 7 - Change EC2 Instance Type](<./Day 7 - Change EC2 Instance Type>)
-* [Day 8 - Enable Stop Protection for EC2 Instance](<./Day 8 - Enable Stop Protection for EC2 Instance>)
-* [Day 9 - Enable Termination Protection for EC2 Instance](<./Day 9 - Enable Termination Protection for EC2 Instance>)
-* [Day 13 - Create AMI from EC2 Instance](<./Day 13 - Create AMI from EC2 Instance>)
-* [Day 14 - Terminate EC2 Instance](<./Day 14 - Terminate EC2 Instance>)
-* [Day 21 - Setting Up an EC2 Instance with an Elastic IP for Application Hosting](<./Day 21 - Setting Up an EC2 Instance with an Elastic IP for Application Hosting>)
-* [Day 22 - Configuring Secure SSH Access to an EC2 Instance](<./Day 22 - Configuring Secure SSH Access to an EC2 Instance>)
-* [Day 25 - Setting Up an EC2 Instance and CloudWatch Alarm](<./Day 25 - Setting Up an EC2 Instance and CloudWatch Alarm>)
-* [Day 26 - Configuring an EC2 Instance as a Web Server with Nginx](<./Day 26 - Configuring an EC2 Instance as a Web Server with Nginx>)
-* [Day 44 - Implementing Auto Scaling for High Availability in AWS](<./Day 44 - Implementing Auto Scaling for High Availability in AWS>)
+* [Day 1 - Create Key Pair](<./compute/Day 1 - Create Key Pair>)
+* [Day 6 - Launch EC2 Instance](<./compute/Day 6 - Launch EC2 Instance>)
+* [Day 7 - Change EC2 Instance Type](<./compute/Day 7 - Change EC2 Instance Type>)
+* [Day 8 - Enable Stop Protection for EC2 Instance](<./compute/Day 8 - Enable Stop Protection for EC2 Instance>)
+* [Day 9 - Enable Termination Protection for EC2 Instance](<./compute/Day 9 - Enable Termination Protection for EC2 Instance>)
+* [Day 13 - Create AMI from EC2 Instance](<./compute/Day 13 - Create AMI from EC2 Instance>)
+* [Day 14 - Terminate EC2 Instance](<./compute/Day 14 - Terminate EC2 Instance>)
+* [Day 21 - Setting Up an EC2 Instance with an Elastic IP for Application Hosting](<./compute/Day 21 - Setting Up an EC2 Instance with an Elastic IP for Application Hosting>)
+* [Day 22 - Configuring Secure SSH Access to an EC2 Instance](<./compute/Day 22 - Configuring Secure SSH Access to an EC2 Instance>)
+* [Day 25 - Setting Up an EC2 Instance and CloudWatch Alarm](<./compute/Day 25 - Setting Up an EC2 Instance and CloudWatch Alarm>)
+* [Day 26 - Configuring an EC2 Instance as a Web Server with Nginx](<./compute/Day 26 - Configuring an EC2 Instance as a Web Server with Nginx>)
+* [Day 44 - Implementing Auto Scaling for High Availability in AWS](<./compute/Day 44 - Implementing Auto Scaling for High Availability in AWS>)
 
 ### [Networking](./networking) (Days 2, 3, 10, 11, 24, 27, 29, 30, 36, 40, 45, 49)
 This domain covers virtual network engineering in AWS. I built custom public and private VPCs, created subnets across multiple Availability Zones, configured Internet Gateways, managed route table rules, and chained security groups to protect backend targets. I also set up Elastic IPs, attached secondary ENIs, deployed Application Load Balancers with target groups, established two-way VPC Peering connections, deployed both EC2-based NAT Instances and managed AWS NAT Gateways, and troubleshot a VPC with a detached Internet Gateway.
 
-* [Day 2 - Create Security Group](<./Day 2 - Create Security Group>)
-* [Day 3 - Create Subnet](<./Day 3 - Create Subnet>)
-* [Day 10 - Attach Elastic IP to EC2 Instance](<./Day 10 - Attach Elastic IP to EC2 Instance>)
-* [Day 11 - Attach Elastic Network Interface to EC2 Instance](<./Day 11 - Attach Elastic Network Interface to EC2 Instance>)
-* [Day 24 - Setting Up an Application Load Balancer for an EC2 Instance](<./Day 24 - Setting Up an Application Load Balancer for an EC2 Instance>)
-* [Day 27 - Configuring a Public VPC with an EC2 Instance for Internet Access](<./Day 27 - Configuring a Public VPC with an EC2 Instance for Internet Access>)
-* [Day 29 - Establishing Secure Communication Between Public and Private VPCs via VPC Peering](<./Day 29 - Establishing Secure Communication Between Public and Private VPCs via VPC Peering>)
-* [Day 30 - Enable Internet Access for Private EC2 using NAT Instance](<./Day 30 - Enable Internet Access for Private EC2 using NAT Instance>)
-* [Day 36 - Load Balancing EC2 Instances with Application Load Balancer](<./Day 36 - Load Balancing EC2 Instances with Application Load Balancer>)
-* [Day 40 - Troubleshooting Internet Accessibility for an EC2-Hosted Application](<./Day 40 - Troubleshooting Internet Accessibility for an EC2-Hosted Application>)
-* [Day 45 - Configure NAT Gateway for Internet Access in a Private VPC](<./Day 45 - Configure NAT Gateway for Internet Access in a Private VPC>)
-* [Day 49 - Centralized Audit Logging with VPC Peering](<./Day 49 - Centralized Audit Logging with VPC Peering>)
+* [Day 2 - Create Security Group](<./networking/Day 2 - Create Security Group>)
+* [Day 3 - Create Subnet](<./networking/Day 3 - Create Subnet>)
+* [Day 10 - Attach Elastic IP to EC2 Instance](<./networking/Day 10 - Attach Elastic IP to EC2 Instance>)
+* [Day 11 - Attach Elastic Network Interface to EC2 Instance](<./networking/Day 11 - Attach Elastic Network Interface to EC2 Instance>)
+* [Day 24 - Setting Up an Application Load Balancer for an EC2 Instance](<./networking/Day 24 - Setting Up an Application Load Balancer for an EC2 Instance>)
+* [Day 27 - Configuring a Public VPC with an EC2 Instance for Internet Access](<./networking/Day 27 - Configuring a Public VPC with an EC2 Instance for Internet Access>)
+* [Day 29 - Establishing Secure Communication Between Public and Private VPCs via VPC Peering](<./networking/Day 29 - Establishing Secure Communication Between Public and Private VPCs via VPC Peering>)
+* [Day 30 - Enable Internet Access for Private EC2 using NAT Instance](<./networking/Day 30 - Enable Internet Access for Private EC2 using NAT Instance>)
+* [Day 36 - Load Balancing EC2 Instances with Application Load Balancer](<./networking/Day 36 - Load Balancing EC2 Instances with Application Load Balancer>)
+* [Day 40 - Troubleshooting Internet Accessibility for an EC2-Hosted Application](<./networking/Day 40 - Troubleshooting Internet Accessibility for an EC2-Hosted Application>)
+* [Day 45 - Configure NAT Gateway for Internet Access in a Private VPC](<./networking/Day 45 - Configure NAT Gateway for Internet Access in a Private VPC>)
+* [Day 49 - Centralized Audit Logging with VPC Peering](<./networking/Day 49 - Centralized Audit Logging with VPC Peering>)
 
 ### [Storage](./storage) (Days 4, 5, 12, 15, 23, 39, 50)
 
 This section covers block and object storage. I configured S3 bucket versioning to safeguard files, applied public access configurations and bucket policies for static website hosting, and used `aws s3 sync` for data migrations. For block storage, I created and attached GP3 EBS volumes, configured device mappings (`/dev/sdb`), and took point-in-time EBS snapshots.
 
-* [Day 4 - Enable Versioning for S3 Bucket](<./Day 4 - Enable Versioning for S3 Bucket>)
-* [Day 5 - Create GP3 Volume](<./Day 5 - Create GP3 Volume>)
-* [Day 12 - Attach Volume to EC2 Instance](<./Day 12 - Attach Volume to EC2 Instance>)
-* [Day 15 - Create Volume Snapshot](<./Day 15 - Create Volume Snapshot>)
-* [Day 23 - Data Migration Between S3 Buckets Using AWS CLI](<./Day 23 - Data Migration Between S3 Buckets Using AWS CLI>)
-* [Day 39 - Hosting a Static Website on AWS S3](<./Day 39 - Hosting a Static Website on AWS S3>)
-* [Day 50 - Expanding EC2 Instance Storage for Development Needs](<./Day 50 - Expanding EC2 Instance Storage for Development Needs>)
+* [Day 4 - Enable Versioning for S3 Bucket](<./storage/Day 4 - Enable Versioning for S3 Bucket>)
+* [Day 5 - Create GP3 Volume](<./storage/Day 5 - Create GP3 Volume>)
+* [Day 12 - Attach Volume to EC2 Instance](<./storage/Day 12 - Attach Volume to EC2 Instance>)
+* [Day 15 - Create Volume Snapshot](<./storage/Day 15 - Create Volume Snapshot>)
+* [Day 23 - Data Migration Between S3 Buckets Using AWS CLI](<./storage/Day 23 - Data Migration Between S3 Buckets Using AWS CLI>)
+* [Day 39 - Hosting a Static Website on AWS S3](<./storage/Day 39 - Hosting a Static Website on AWS S3>)
+* [Day 50 - Expanding EC2 Instance Storage for Development Needs](<./storage/Day 50 - Expanding EC2 Instance Storage for Development Needs>)
 
 
 
@@ -90,45 +90,45 @@ This section covers block and object storage. I configured S3 bucket versioning 
 
 This section covers managed relational and NoSQL databases. I deployed private Amazon RDS MySQL instances using custom DB subnet groups spanning multiple Availability Zones, enabled storage autoscaling, executed manual database snapshots, restored snapshots into new database instances, connected an EC2 web application to a private RDS database, and created Amazon DynamoDB tables with custom partition keys and on-demand billing.
 
-* [Day 31 - Configuring a Private RDS Instance for Application Development](<./Day 31 - Configuring a Private RDS Instance for Application Development>)
-* [Day 32 - Snapshot and Restoration of an RDS Instance](<./Day 32 - Snapshot and Restoration of an RDS Instance>)
-* [Day 35 - Deploying and Managing Applications on AWS](<./Day 35 - Deploying and Managing Applications on AWS>)
-* [Day 42 - Building and Managing NoSQL Databases with AWS DynamoDB](<./Day 42 - Building and Managing NoSQL Databases with AWS DynamoDB>)
+* [Day 31 - Configuring a Private RDS Instance for Application Development](<./databases/Day 31 - Configuring a Private RDS Instance for Application Development>)
+* [Day 32 - Snapshot and Restoration of an RDS Instance](<./databases/Day 32 - Snapshot and Restoration of an RDS Instance>)
+* [Day 35 - Deploying and Managing Applications on AWS](<./databases/Day 35 - Deploying and Managing Applications on AWS>)
+* [Day 42 - Building and Managing NoSQL Databases with AWS DynamoDB](<./databases/Day 42 - Building and Managing NoSQL Databases with AWS DynamoDB>)
 
 
 ### [Security & Identity](./security-identity) (Days 16, 17, 18, 19, 20, 37, 41)
 This domain covers identity and access governance. I created IAM users and groups, wrote custom IAM policies following the principle of least privilege, attached policies to identities, built IAM roles with service trust policies (`ec2.amazonaws.com`), and created instance profiles to grant EC2 instances keyless access to services. I also managed customer-managed encryption keys using AWS KMS to encrypt and decrypt sensitive files.
 
-* [Day 16 - Create IAM User](<./Day 16 - Create IAM User>)
-* [Day 17 - Create IAM Group](<./Day 17 - Create IAM Group>)
-* [Day 18 - Create Read-Only IAM Policy for EC2 Console Access](<./Day 18 - Create Read-Only IAM Policy for EC2 Console Access>)
-* [Day 19 - Attach IAM Policy to IAM User](<./Day 19 - Attach IAM Policy to IAM User>)
-* [Day 20 - Create IAM Role for EC2 with Policy Attachment](<./Day 20 - Create IAM Role for EC2 with Policy Attachment>)
-* [Day 37 - Managing EC2 Access with S3 Role-based Permissions](<./Day 37 - Managing EC2 Access with S3 Role-based Permissions>)
-* [Day 41 - Securing Data with AWS KMS](<./Day 41 - Securing Data with AWS KMS>)
+* [Day 16 - Create IAM User](<./security-identity/Day 16 - Create IAM User>)
+* [Day 17 - Create IAM Group](<./security-identity/Day 17 - Create IAM Group>)
+* [Day 18 - Create Read-Only IAM Policy for EC2 Console Access](<./security-identity/Day 18 - Create Read-Only IAM Policy for EC2 Console Access>)
+* [Day 19 - Attach IAM Policy to IAM User](<./security-identity/Day 19 - Attach IAM Policy to IAM User>)
+* [Day 20 - Create IAM Role for EC2 with Policy Attachment](<./security-identity/Day 20 - Create IAM Role for EC2 with Policy Attachment>)
+* [Day 37 - Managing EC2 Access with S3 Role-based Permissions](<./security-identity/Day 37 - Managing EC2 Access with S3 Role-based Permissions>)
+* [Day 41 - Securing Data with AWS KMS](<./security-identity/Day 41 - Securing Data with AWS KMS>)
 
 ### [Serverless & Messaging](./serverless-messaging) (Days 33, 34, 46, 47)
 
 This section covers event-driven architecture and asynchronous communication. I authored and deployed Python Lambda functions using both the console and the AWS CLI, configured S3 event notifications to trigger automated file copying, implemented priority message routing using Amazon SNS filter policies and Amazon SQS queues, and set up CloudWatch metric alarms to monitor CPU utilization and notify SNS topics.
 
-* [Day 33 - Create a Lambda Function](<./Day 33 - Create a Lambda Function>)
-* [Day 34 - Create a Lambda Function Using CLI](<./Day 34 - Create a Lambda Function Using CLI>)
-* [Day 46 - Event-Driven Processing with Amazon S3 and Lambda](<./Day 46 - Event-Driven Processing with Amazon S3 and Lambda>)
-* [Day 47 - Integrating AWS SQS and SNS for Reliable Messaging](<./Day 47 - Integrating AWS SQS and SNS for Reliable Messaging>)
+* [Day 33 - Create a Lambda Function](<./serverless-messaging/Day 33 - Create a Lambda Function>)
+* [Day 34 - Create a Lambda Function Using CLI](<./serverless-messaging/Day 34 - Create a Lambda Function Using CLI>)
+* [Day 46 - Event-Driven Processing with Amazon S3 and Lambda](<./serverless-messaging/Day 46 - Event-Driven Processing with Amazon S3 and Lambda>)
+* [Day 47 - Integrating AWS SQS and SNS for Reliable Messaging](<./serverless-messaging/Day 47 - Integrating AWS SQS and SNS for Reliable Messaging>)
 
 ### [Containers](./containers) (Days 28, 38, 43)
 
 This folder covers containerized workflows on AWS. I created private Amazon ECR repositories, authenticated Docker, and pushed custom application images. I also set up Amazon ECS clusters, wrote task definitions, deployed services using serverless AWS Fargate, and provisioned managed Amazon EKS Kubernetes clusters with private endpoints across three Availability Zones.
 
-* [Day 28 - Creating a Private ECR Repository](<./Day 28 - Creating a Private ECR Repository>)
-* [Day 38 - Deploying Containerized Applications with Amazon ECS](<./Day 38 - Deploying Containerized Applications with Amazon ECS>)
-* [Day 43 - Scaling and Managing Kubernetes Clusters with Amazon EKS](<./Day 43 - Scaling and Managing Kubernetes Clusters with Amazon EKS>)
+* [Day 28 - Creating a Private ECR Repository](<./containers/Day 28 - Creating a Private ECR Repository>)
+* [Day 38 - Deploying Containerized Applications with Amazon ECS](<./containers/Day 38 - Deploying Containerized Applications with Amazon ECS>)
+* [Day 43 - Scaling and Managing Kubernetes Clusters with Amazon EKS](<./containers/Day 43 - Scaling and Managing Kubernetes Clusters with Amazon EKS>)
 
 ### [Infrastructure as Code](./infrastructure-as-code) (Days 47, 48)
 This section covers automated infrastructure provisioning using AWS CloudFormation. I wrote declarative YAML templates to deploy serverless applications, managed named IAM capabilities (`CAPABILITY_NAMED_IAM`), and automated multi-resource messaging and compute architectures.
 
-* [Day 47 - Integrating AWS SQS and SNS for Reliable Messaging](<./Day 47 - Integrating AWS SQS and SNS for Reliable Messaging>) (also listed under Serverless & Messaging)
-* [Day 48 - Automating Infrastructure Deployment with AWS CloudFormation](<./Day 48 - Automating Infrastructure Deployment with AWS CloudFormation>)
+* [Day 47 - Integrating AWS SQS and SNS for Reliable Messaging](<./infrastructure-as-code/Day 47 - Integrating AWS SQS and SNS for Reliable Messaging>) (also listed under Serverless & Messaging)
+* [Day 48 - Automating Infrastructure Deployment with AWS CloudFormation](<./infrastructure-as-code/Day 48 - Automating Infrastructure Deployment with AWS CloudFormation>)
 
 ## Certification
 
